@@ -1,17 +1,3 @@
----
-title: ICU Early Warning & Sepsis Prediction Agent
-emoji: 🏥
-colorFrom: red
-colorTo: indigo
-sdk: gradio
-sdk_version: 5.9.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: AI sepsis detection and rapid response alerting
-python_version: "3.10"
----
-
 # ICU Sepsis Early Warning Agent
 
 Monitors ICU vitals, scores sepsis risk, and alerts rapid response teams through n8n.
